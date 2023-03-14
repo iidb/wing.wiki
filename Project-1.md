@@ -1,3 +1,5 @@
+欢迎来到Wing！希望这个框架能赋予你在DB世界中翱翔的能力（确信）
+
 你的第一个project是写一个B+Tree。在Wing里，所有的table和index都用B+tree存储。由于现在还没有index，所以你只需要关注table就好了。table的存储有一些特别的性质：
 
 * key是unique的。也就是说，如果你碰到存在和正在插入的key相同的key的话，你应该返回错误并且不改动B+tree的任何地方。
